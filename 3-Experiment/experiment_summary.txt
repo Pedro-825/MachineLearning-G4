@@ -67,10 +67,10 @@ TEMPORAL VALIDATION (rolling origin, 3 six-month test windows)
 
 EXECUTION TIMES (scenario D, N runs)
 ------------------------------------------------------------
-  LSTM           train=102.20+/-1.14s  pred=1.170+/-0.012s
-  Random Forest  train=7.99+/-0.18s  pred=0.090+/-0.011s
-  SVR            train=1.23+/-0.02s  pred=1.382+/-0.018s
-  XGBoost        train=1.70+/-0.01s  pred=0.015+/-0.000s
+  LSTM           train=103.57+/-1.27s  pred=1.126+/-0.059s
+  Random Forest  train=8.27+/-0.09s  pred=0.096+/-0.000s
+  SVR            train=1.20+/-0.02s  pred=1.348+/-0.030s
+  XGBoost        train=1.83+/-0.01s  pred=0.017+/-0.000s
 
 HIGH-DEMAND THRESHOLD
 ------------------------------------------------------------

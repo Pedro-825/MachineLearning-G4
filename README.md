@@ -47,8 +47,8 @@ Cada escenario se optimiza de forma independiente (hiperparámetros) y se evalú
 
 | Modelo | MAE (MW) | RMSE (MW) | R² | MAPE (%) |
 | --- | --- | --- | --- | --- |
-| **XGBoost** | 3,90 | **6,48** | **0,9880** | 1,74 |
-| Random Forest | **4,16** | 7,14 | 0,9854 | **1,85** |
+| **XGBoost** | **3,90** | **6,48** | **0,9880** | **1,74** |
+| Random Forest | 4,16 | 7,14 | 0,9854 | 1,85 |
 | LSTM | 5,29 | 8,40 | 0,9798 | 2,31 |
 | SVR | 7,71 | 10,90 | 0,9660 | 3,64 |
 
@@ -65,7 +65,7 @@ El ordenamiento de los modelos se mantiene estable entre ventanas: XGBoost es el
 | LSTM | 4,43 ± 2,40 | 6,26 ± 3,42 | 0,977 ± 0,010 |
 | SVR | 8,65 ± 2,50 | 12,52 ± 4,16 | 0,871 ± 0,120 |
 
-**Conclusiones principales:** los modelos de árboles (XGBoost y Random Forest) son los más competitivos. Las variables temporales aportan la mayor mejora sobre el historial de demanda, mientras que la meteorología por sí sola no la aporta (su efecto estacional ya queda absorbido por el calendario). XGBoost ofrece la mejor relación entre precisión y coste computacional.
+**Conclusiones principales:** XGBoost es el mejor modelo en todas las métricas (MAE 3,90 MW, RMSE 6,48 MW, R² 0,988, MAPE 1,74 %), seguido de Random Forest; los modelos basados en árboles son los más competitivos. Las variables temporales aportan la mayor mejora sobre el historial de demanda, mientras que la meteorología por sí sola no la aporta (su efecto estacional ya queda absorbido por el calendario). XGBoost ofrece además la mejor relación entre precisión y coste computacional.
 
 ## Estructura del repositorio
 
